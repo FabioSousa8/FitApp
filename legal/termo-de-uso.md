@@ -73,7 +73,7 @@ Este termo é regido pelas leis da República Federativa do Brasil. Fica eleito 
 
 ## 12. Contato
 
-Dúvidas sobre este termo, sobre a Política de Privacidade (`legal/politica-de-privacidade.md`) ou solicitações relacionadas aos seus dados: **recomendação de canal — um e-mail dedicado ao app (não o e-mail pessoal do Fabio), por exemplo algo como `contato.fitapp@gmail.com`, até existir um domínio próprio.** Essa é só uma recomendação de formato; a conta em si ainda precisa ser criada de fato (ação de quem é responsável pelo app — não posso criar contas em nome de ninguém) e o endereço real precisa substituir este texto antes de publicar.
+Dúvidas sobre este termo, sobre a Política de Privacidade (`legal/politica-de-privacidade.md`) ou solicitações relacionadas aos seus dados: **team.fortevo@gmail.com**.
 
 ---
 
@@ -82,5 +82,5 @@ Dúvidas sobre este termo, sobre a Política de Privacidade (`legal/politica-de-
 - Revisão por advogado (Brasil, direito do consumidor + LGPD) — condição pra publicar, não opcional.
 - Definir o nome legal/jurídico do responsável pelo app (pessoa física/CNPJ) pra preencher as lacunas de identificação e foro.
 - ~~Escrever a Política de Privacidade completa (LGPD) referenciada na seção 8~~ — resolvido (out/2026): `legal/politica-de-privacidade.md`. Ainda precisa da mesma revisão jurídica.
-- Criar de verdade o e-mail de contato recomendado na seção 12 (ou outro, se preferir) — ação de quem é responsável pelo app, não deste assistente.
+- ~~Criar de verdade o e-mail de contato recomendado na seção 12 (ou outro, se preferir)~~ — resolvido (11/12/2026): e-mail `team.fortevo@gmail.com` criado pelo Fabio.
 - Confirmar o nome do produto antes da versão final — ainda em aberto (decisão de branding, #3 na lista de pendências).

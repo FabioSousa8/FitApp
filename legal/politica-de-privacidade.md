@@ -72,7 +72,7 @@ O FitApp é destinado a pessoas com 18 anos ou mais (mesma regra do termo de uso
 
 ## 11. Encarregado de dados (DPO) e contato
 
-[E-mail de contato pra dúvidas, solicitações de direitos e encarregado de dados — a definir. Ver pendência no rodapé: precisa de uma conta real, que depende de uma ação do Fabio, não deste assistente.]
+Para dúvidas, solicitações de direitos e contato com o encarregado de dados: **team.fortevo@gmail.com**.
 
 A LGPD (art. 41) exige que o controlador publique o contato do encarregado de dados. Enquanto o FitApp for operado por uma única pessoa, esse papel provavelmente é o próprio responsável pelo app — a revisão jurídica deve confirmar se isso é suficiente nesta fase (beta fechado, poucos usuários) ou se algo mais formal é necessário.
 
@@ -86,6 +86,6 @@ Esta política pode ser atualizada. Mudanças relevantes serão comunicadas aos 
 
 - **Revisão por advogado especializado em LGPD** — condição pra publicar, não opcional. Em especial: confirmar se os dados de limitação física (seção 3) são de fato "dado sensível" sob o art. 5º, II e, se forem, se o fluxo de consentimento atual (aceitar o termo de uso ao criar conta) satisfaz o art. 11, ou se é preciso um consentimento destacado e específico só pra esse campo.
 - Definir o nome legal/jurídico do responsável pelo app (mesma pendência do termo de uso) — preenche a seção 2.
-- Decidir e **criar de verdade** o e-mail/canal de contato da seção 11 — ação do Fabio, não posso criar contas em nome dele.
+- ~~Decidir e **criar de verdade** o e-mail/canal de contato da seção 11~~ — resolvido (11/12/2026): e-mail `team.fortevo@gmail.com` criado pelo Fabio.
 - Decidir a região de hospedagem do projeto Supabase antes de criá-lo de verdade (seção 5) — afeta se há transferência internacional de dado.
 - Confirmar se, nesta fase de poucos usuários, é preciso formalizar um encarregado de dados (seção 11) ou se isso pode esperar um volume maior de usuários — pergunta pra revisão jurídica.
