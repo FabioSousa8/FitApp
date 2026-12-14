@@ -11,6 +11,7 @@ Nesta ordem, porque cada um depende do anterior:
    - Esperar a revisão jurídica de verdade antes de convidar qualquer pessoa — mais seguro, mais lento.
    - Rodar esta primeira rodada só com um grupo muito pequeno e de confiança (ver seção 1), sendo transparente com eles de que os termos ainda são rascunho — reduz o risco mas não elimina.
    Qualquer que seja a escolha, o e-mail de contato real (seção 12 do termo de uso) precisa existir antes do primeiro convite — é o canal pra alguém reportar um problema ou pedir exclusão de dados.
+   **Decisão do Fabio (11/12/2026):** rodar esta primeira rodada com um grupo pequeno e de confiança, sendo transparente de que os termos ainda são rascunho. O e-mail de contato real `team.fortevo@gmail.com` foi criado pelo Fabio em 11/12/2026.
 3. **Teste end-to-end feito por você mesmo**, do zero (conta nova, cadastro completo, protocolo gerado), depois dos dois pontos acima — antes de pedir pra qualquer outra pessoa fazer isso.
 
 ## 1. Tamanho e perfil do primeiro grupo
@@ -71,7 +72,7 @@ Não é uma data travada, é uma ordem de grandeza:
 
 ## Pendências desta logística
 
-- E-mail/canal de contato real ainda não existe (ver `legal/termo-de-uso.md` seção 12 e `legal/politica-de-privacidade.md` seção 11) — bloqueia o convite do primeiro usuário.
+- ~~E-mail/canal de contato real ainda não existe~~ — resolvido (11/12/2026): `team.fortevo@gmail.com` criado pelo Fabio (ver `legal/termo-de-uso.md` seção 12 e `legal/politica-de-privacidade.md` seção 11).
 - ~~Projeto Supabase real ainda não existe~~ — resolvido (out/2026).
-- Decisão em aberto: esperar revisão jurídica ou rodar com grupo de confiança primeiro (seção 0, ponto 2) — decisão do Fabio.
+- ~~Decisão em aberto: esperar revisão jurídica ou rodar com grupo de confiança primeiro (seção 0, ponto 2)~~ — resolvido (11/12/2026): Fabio decidiu rodar com grupo pequeno e de confiança, sendo transparente de que os termos ainda são rascunho.
 - Formulário/roteiro de feedback (seção 3) ainda não foi criado de fato.
